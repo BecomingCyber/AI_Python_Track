@@ -26,6 +26,8 @@ Setting up a free, open-weight AI model (Meta's Llama 3.2, 3B) on my own Windows
 6. Created a virtual environment with `uv venv` and installed the `ollama` library into it.
 7. Ran the course's `check_setup.py` (provided by the instructor in Canvas), which confirmed the Python version, the library, and a live response from the model. Before the course file was available, I tested the setup with a stand-in script written with an AI assistant, and both passed.
 
+![Setup check passing: Python 3.14.3, ollama library installed, and a reply from the local model](screenshots/lab0-03-setup-check-passed.png)
+
 ## Observations
 
 `ollama ps` while the model was loaded:

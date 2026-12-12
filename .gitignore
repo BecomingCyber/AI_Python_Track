@@ -7,3 +7,4 @@ check_setup.py
 lab1_prompt_builder.py
 lab2_few_shot.py
 messages.csv
+screenshots/raw/
